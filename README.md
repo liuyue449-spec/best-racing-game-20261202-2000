@@ -1,8 +1,8 @@
 # Sunset Ridge Grand Prix
 
-[![rank](https://img.shields.io/badge/rank-unranked-lightgrey)](https://make.fun/c/best-racing-game-20261202-2000)
-[![reward $100](https://img.shields.io/badge/reward-%24100-green)](https://make.fun/c/best-racing-game-20261202-2000)
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/liuyue449-spec/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/liuyue449-spec/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A top-down arcade racer for the [make.fun best racing game bounty](https://make.fun/c/best-racing-game-20261202-2000): 3 laps around Sunset Ridge, a hand-built loop with a hairpin, an S-bend and a fast sweeper, against three rivals — Mara, Juno and Kip — who rubber-band just enough to keep the field close to the flag.
 
