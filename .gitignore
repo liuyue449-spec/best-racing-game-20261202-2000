@@ -1,0 +1,7 @@
+node_modules/
+dist/
+out/
+__pycache__/
+*.pyc
+best-racing-game-20261202-2000-kit/
+.DS_Store
